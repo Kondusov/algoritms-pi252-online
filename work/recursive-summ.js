@@ -6,3 +6,13 @@ function sum(arr) {
     return arr[0] + sum(arr.slice(1));
 }
 console.log(sum([67, 4, 3]));
+
+
+    function sum2(arr, i = 0) {
+            // Базовый случай: если индекс дошел до конца массива, возвращаем 0
+            if (i >= arr.length) return 0;
+            
+            // Текущий элемент + запуск функции для следующего индекса
+            return arr[i] + sum(arr, i + 1);
+    }
+    console.log(sum2([67, 4, 3]));
